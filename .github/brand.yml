@@ -1,0 +1,9 @@
+name: DataWhisper
+description: "AI-Powered Data Analysis Assistant - Analyze your data using natural language"
+url: https://github.com/Yumu715/DataWhisper
+
+color:
+  primary: "#667eea"
+  secondary: "#764ba2"
+
+logo: assets/logo.png
